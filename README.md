@@ -24,7 +24,7 @@ What if we could overlay and compare operator opinions across many sources? Scal
 
 **[GitHub is the New LinkedIn](https://github.com/emre-t808/github-is-the-new-linkedin)**
 
-LinkedIn is where you describe the work you have done. GitHub is where you share and prove it. This essay explores why knowledge workers, especially in People, Culture and recruiting, should build their second brains and living SOPs in version control. You can also read it at [emretuncbilek.com](https://emretuncbilek.com/writing/github-is-the-new-linkedin).
+LinkedIn is where you describe the work you have done. GitHub is where you share and prove it. Part 1 of a six-part series on why verifiable work matters more than polished summaries in the AI era, especially for people in HR, People & Culture, and recruiting. You can also read it at [emretuncbilek.com](https://emretuncbilek.com/writing/github-is-the-new-linkedin).
 
 **Inside AppSamurai**
 
